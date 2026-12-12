@@ -41,3 +41,35 @@ I aim to combine my programming foundation with AI engineering knowledge through
 **Program:** Silicon Valley AI Engineering Residency
 
 **Maintained by:** Pranav
+## Current Learning Activities
+
+As part of my AI Engineering Residency, I am actively working on strengthening my software engineering foundation.
+
+### Activities Completed
+
+- Created and configured a GitHub repository.
+- Learned essential Git commands.
+- Created a separate feature branch.
+- Practiced staging and committing changes.
+- Documented Git fundamentals.
+- Defined short-term and long-term engineering goals.
+
+### Upcoming Activities
+
+- Practice Git branching and merging.
+- Understand Pull Requests.
+- Learn collaborative development workflows.
+- Explore AI engineering concepts.
+- Build practical engineering projects.
+
+## Git Workflow
+
+This repository follows a structured Git workflow:
+
+1. Create a feature branch.
+2. Make project changes.
+3. Stage modified files.
+4. Commit changes with meaningful messages.
+5. Push the feature branch to GitHub.
+6. Create a Pull Request.
+7. Review and merge changes into the main branch.
